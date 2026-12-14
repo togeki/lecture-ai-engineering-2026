@@ -203,6 +203,17 @@ CloudWatch Logsなどの料金は含まれていない。
 
 ## 片付け
 
-- 片付けの状況：後で行う（予定の時期：宿題提出後）
+- 片付けの状況：済（2026年12月14日）
 - `terraform destroy` の最後の行：
+
+```text
+Destroy complete! Resources: 36 destroyed.
+```
+
 - state 用のバケットの削除：
+
+```text
+Versions: 15 件を削除しました。
+DeleteMarkers: 8 件を削除しました。
+バケット simplechat-tfstate-<ACCOUNT_ID>-us-east-1 を削除しました。
+```
